@@ -334,7 +334,6 @@ export const HERRAMIENTA_HIDRAULICA_NEUMATICA: Product[] = [
     description:
       "El Makita GB602 es un esmeril de banco compacto pero robusto, diseñado para ofrecer un mantenimiento constante de herramientas y piezas metálicas con una estabilidad excepcional. Gracias a su motor tipo condensador dividido, garantiza una alta eficiencia operativa con una reducción significativa del ruido y las vibraciones, lo que lo hace ideal para talleres industriales y estaciones de afilado profesional.",
     price: 1100000,
-    promoPrice: 650000,
     warranty: "1 año",
     image: getImage(
       "productos/herramienta-hidraulica-neumatica/esmeril-maquita-gb602.webp",
@@ -395,6 +394,39 @@ export const HERRAMIENTA_HIDRAULICA_NEUMATICA: Product[] = [
       Amperaje: "7.5A",
       "Longitud Total": "10-3/4″",
       "Peso Neto": "2,9 kg",
+    },
+  },
+
+  {
+    id: "taladro-percutor-makita-hp1630",
+    name: 'Taladro Percutor Makita HP1630',
+    category: Category.HERRAMIENTA_HIDRAULICA_NEUMATICA,
+    brand: "",
+    description:
+      'El Taladro Percutor Makita HP1630 cuenta con un potente motor de 710 W y velocidad variable para perforar concreto, acero y madera. Ofrece función de percusión y rotación, diseño ergonómico y capacidad de perforación de hasta 16 mm en concreto, ideal para trabajos de construcción, instalación y mantenimiento.',
+    price: 650000,
+    promoPrice: 520000,
+    warranty: "1 año",
+    image: getImage(
+      "productos/herramienta-hidraulica-neumatica/taladro-percutor-makita-hp1630.webp",
+    ),
+    images: [
+      getImage(
+        "productos/herramienta-hidraulica-neumatica/taladro-percutor-makita-hp1630.webp",
+      ),
+      getImage(
+        "productos/herramienta-hidraulica-neumatica/taladro-percutor-makita-hp1630-punta.webp",
+      ),
+      getImage(
+        "productos/herramienta-hidraulica-neumatica/taladro-percutor-makita-hp1630-uso.webp",
+      ),
+    ],
+    specs: {
+      Modelo: "HP1630",
+      Potencia: "710 W",
+      'Velocidad sin carga': "0-3.200",
+      Capacidad: 'concreto 16 mm(5/8″), madera 30 mm(1/2"), acero 13 mm(1-3/16")',
+      "Peso Neto": "2,1 kg",
     },
   },
 ];

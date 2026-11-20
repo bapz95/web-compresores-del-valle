@@ -72,6 +72,36 @@ export const COMPRESORES: Product[] = [
   },
 
   {
+    id: "compresor-monofasico-3hp",
+    name: "Compresor Monofásico 3 HP",
+    category: Category.COMPRESORES,
+    subCategory: SubCategory.PISTON,
+    brand: "",
+    description:
+      "Un compresor de 3 HP  es el estándar de oro para talleres profesionales pequeños y medianos. Es el paso intermedio perfecto entre un equipo casero y uno industrial pesado. Es ideal para operar herramientas que requieren un flujo constante pero no excesivo, como: PISTOLAS DE IMPACTOS, LIJADORAS ORBITALES, PUNTILLADORAS, PISTOLAS DE PINTURA HVLP.",
+    price: 4500000,
+    warranty: "1 Año",
+    image: getImage(
+      "productos/compresores/piston/compresor-monofasico-3hp.webp",
+    ),
+    images: [
+      getImage("productos/compresores/piston/compresor-monofasico-3hp.webp"),
+    ],
+    specs: {
+      Potencia: "3 HP",
+      Cabezote: "3065 reforzado",
+      Cilindros: "3(65 mm)",
+      "RPM Cabezote": "900",
+      "Desplazamiento del Cabezote": "3 CFM",
+      Motor: "WEG Brasilero 110/220 V",
+      "RPM Motor": "3600",
+      "Capacidad del tanque": "45 GL/170 L",
+      "Presión Maxima": "100 PSI",
+      "Tipo de Trabajo": "Industrial",
+    },
+  },
+
+  {
     id: "compresor-gasolina-1hp",
     name: "Compresor Gasolina 1 HP",
     category: Category.COMPRESORES,
@@ -102,6 +132,39 @@ export const COMPRESORES: Product[] = [
       "Tipo de Trabajo": "Industrial",
     },
   },
+
+  {
+    id: "compresor-gasolina-3hp",
+    name: "Compresor Gasolina 3 HP",
+    category: Category.COMPRESORES,
+    subCategory: SubCategory.DIESEL_GASOLINA,
+    brand: "",
+    description:
+      "Este equipo de uso industrial, equipado con un potente motor a gasolina de 6.5 HP, está diseñado para ofrecer máxima autonomía en lugares sin acceso a energía eléctrica. Este compresor garantiza un flujo de aire constante para alimentar herramientas neumáticas, equipos de pintura y tareas de mantenimiento en fincas, obras civiles o unidades móviles de servicio. Es la solución robusta y versátil para quienes necesitan potencia garantizada en cualquier lugar.",
+    price: 6800000,
+    warranty: "1 Año",
+    image: getImage(
+      "productos/compresores/diesel-gasolina/compresor-gasolina-3hp.webp",
+    ),
+    images: [
+      getImage(
+        "productos/compresores/diesel-gasolina/compresor-gasolina-3hp.webp",
+      ),
+    ],
+    specs: {
+      Potencia: "3 HP",
+      Cabezote: "3065 reforzado",
+      Cilindros: "3(65 mm)",
+      "RPM Cabezote": "900",
+      "Desplazamiento del Cabezote": "3 CFM",
+      Motor: "Forte Gasolina 6.5 HP",
+      Arranque: "Manual",
+      "Capacidad del tanque": "45 GL/170 L",
+      "Presión Maxima": "150 PSI",
+      "Tipo de Trabajo": "Industrial",
+    },
+  },
+
 
   {
     id: "compresor-monofasico-1.5hp",
@@ -643,5 +706,30 @@ export const COMPRESORES: Product[] = [
       "Caudal de Aire (CFM)": "7.29 - 9 CFM",
       "capacidad tanque": "100 litros",
     },
-  },   
+  }, 
+  
+  {
+    id: "compresor-aire-seco-4hp",
+    name: "Compresor libre de aceite (aire seco) 4 HP",
+    category: Category.COMPRESORES,
+    subCategory: SubCategory.AIRESECO,
+    brand: "",
+    description:
+      "El compresor libre de aceite de 4 HP es un equipo potente y confiable, diseñado para ofrecer un suministro de aire limpio, libre de humedad y de alto rendimiento. Es ideal para trabajos que requieren precisión y calidad, evitando la corrosión en herramientas y garantizando acabados profesionales. Ideal para usos en Equipos odontológicos, médicos, Laboratorios, electrónica y limpieza de equipos delicados.",
+    price: 3500000,
+    warranty: "1 Año",
+    image: getImage(
+      "productos/compresores/aire-seco/compresor-aireseco-4hp.webp",
+    ),
+    images: [
+      getImage("productos/compresores/aire-seco/compresor-aireseco-4hp.webp"),
+    ],
+    specs: {
+      Potencia: "4 HP - 2 UNIDADES 1500W",
+      "Tipo de Aire": "Seco (Libre de aceite / Oil-free)",
+      Voltaje: "110V / 220v (Monofásico)",
+      "Presión Máxima": "120 PSI (8 BAR)",
+      "capacidad tanque": "35 gal/132 litros",
+    },
+  },
 ];
