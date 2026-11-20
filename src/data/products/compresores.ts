@@ -716,7 +716,7 @@ export const COMPRESORES: Product[] = [
     brand: "",
     description:
       "El compresor libre de aceite de 4 HP es un equipo potente y confiable, diseñado para ofrecer un suministro de aire limpio, libre de humedad y de alto rendimiento. Es ideal para trabajos que requieren precisión y calidad, evitando la corrosión en herramientas y garantizando acabados profesionales. Ideal para usos en Equipos odontológicos, médicos, Laboratorios, electrónica y limpieza de equipos delicados.",
-    price: 3500000,
+    price: 5500000,
     warranty: "1 Año",
     image: getImage(
       "productos/compresores/aire-seco/compresor-aireseco-4hp.webp",
