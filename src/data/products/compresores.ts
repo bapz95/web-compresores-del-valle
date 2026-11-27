@@ -44,6 +44,7 @@ export const COMPRESORES: Product[] = [
     description:
       "Este equipo de uso industrial  es perfecto para alimentar herramientas neumáticas como pistolas de pintura de baja presion, infladores, sopletes de limpieza y equipos de mantenimiento en talleres, hogares o pequeños negocios. Su funcionamiento monofásico permite conectarlo fácilmente a la red eléctrica convencional, haciéndolo práctico y versátil.",
     price: 1300000,
+    promoPrice: 1000000,
     warranty: "1 Año",
     image: getImage(
       "productos/compresores/piston/compresor-monofasico-1hp-sencillo.webp",
@@ -242,6 +243,37 @@ export const COMPRESORES: Product[] = [
       Motor: "Forte Gasolina 6.5 HP",
       "Capacidad del tanque": "35 GL/132 L",
       "Presión Minima": "100 PSI",
+      "Presión Maxima": "150 PSI",
+      "Tipo de Trabajo": "Industrial",
+    },
+  },
+  {
+    id: "compresor-gasolina-5hp",
+    name: "Compresor Gasolina 5 HP",
+    category: Category.COMPRESORES,
+    subCategory: SubCategory.DIESEL_GASOLINA,
+    brand: "",
+    description:
+      "Este equipo de uso industrial, equipado con un potente motor a gasolina de 10 HP, está diseñado para ofrecer máxima autonomía en lugares sin acceso a energía eléctrica. Este compresor garantiza un flujo de aire constante para alimentar herramientas neumáticas, equipos de pintura y tareas de mantenimiento en fincas, obras civiles o unidades móviles de servicio. Es la solución robusta y versátil para quienes necesitan potencia garantizada en cualquier lugar.",
+    price: 11500000,
+    warranty: "1 Año",
+    image: getImage(
+      "productos/compresores/diesel-gasolina/compresor-diesel-gasolina-5hp.webp",
+    ),
+    images: [
+      getImage(
+        "productos/compresores/diesel-gasolina/compresor-diesel-gasolina-5hp.webp",
+      ),
+    ],
+    specs: {
+      Potencia: "5 HP",
+      Cabezote: "VA-80",
+      Cilindros: "2(80 mm)",
+      "RPM Cabezote": "900",
+      "Desplazamiento del Cabezote": "14 CFM",
+      Motor: "Gasolina 10 HP",
+      Arranque: "Manual/Electrico",
+      "Capacidad del tanque": "65 GL/246 L",
       "Presión Maxima": "150 PSI",
       "Tipo de Trabajo": "Industrial",
     },
